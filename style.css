@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.topBar {
+
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    height: 90px;
+    
+
+    .logo {
+        display: flex;
+        margin: 25px 30px;
+
+        img {
+            width: 40px;
+            height: 40px;
+
+        }
+
+        color: white;
+
+        h2 {
+            padding-left: 10px;
+            margin: 12px 0px;
+           
+        }
+    }
+
+    .logsign {
+        margin: 30px 30px;
+        padding: 0rem 3rem;
+        
+    .login,.signup{
+        text-decoration: none;
+         font-size: 16px;
+         border: 1px solid white;
+         margin:5px;
+         border-radius: 100px;
+         padding: 8px 30px;
+    }
+    .login{
+        color: white;
+    }
+    }
+    .signup{
+        color: black;
+        background-color: white;
+     
+    }
+     .signup:hover{
+        background-color: rgb(3, 151, 82);
+        color: white;
+     }
+     .login:hover{
+        background-color: rgb(3, 151, 82);
+        color: white;
+     }
+}
+main{
+    .hero{
+        display: flex;
+        flex-direction: column;
+        height: 30rem;
+        text-align: center;
+        justify-content: center;
+        background:linear-gradient(160deg,#6409be 0% ,#36123f 60% , #000000 100%);
+    .childHero{
+        margin-bottom: 5rem;
+      .CH1,.CH2,.CH3{
+        margin: 15px;
+        
+      }
+        .CH1{
+            color: white;
+            font-weight: normal;
+            font-size: 20px;
+           
+        }
+        .CH2{
+            color: white;
+            font-size: 50px;
+        }
+        .CH3{
+            color:white;
+            font-size: 20px;
+            font-weight: normal;
+            
+        }
+        .CH4{
+            display: inline-block;
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+            font-weight: bold;
+            border: 1px solid rgb(71, 69, 69);
+            border-radius: 30px;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: rgb(26, 219, 129);
+        
+        }
+    }
+    }
+    .secCard{
+        display: flex;
+        justify-content: center;
+        background-color: rgb(20, 20, 19);
+        height: 15rem;
+        .card1,.card2,.card3{
+            border: 1px solid rgb(77, 77, 75);
+            background-color: rgb(27, 27, 27);
+            border-radius: 10px;
+            padding: 1rem 2rem;
+            margin: 25px;
+            color: white;
+            img{
+                width: 200px;
+                height: 120px;
+                border-radius: 15px;
+                padding-bottom: 10px;
+            }
+           
+            
+        }
+    }
+}
+footer{
+    background-color: black;
+    height: 200px;
+    .HF1{
+        color: #444343;
+        padding-left: 3rem;
+        padding-top: 2rem;
+        padding-bottom: 9px;
+        font-size: 14px;
+    }
+    .childFoot{
+        display: flex;
+        margin-left: 2rem;
+        
+        
+        
+        .group1 , .group2 , .group3{
+            padding: 0px 20px;
+            h4{
+                color: white;
+                
+            }
+            p{
+                color: #5e5c5c;
+                padding-top: 5px;
+            }
+        }
+    }
+
+}
